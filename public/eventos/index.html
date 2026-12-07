@@ -11,7 +11,7 @@
 
   <meta
     name="description"
-    content="Talleres gratuitos en línea para que los médicos en Ecuador entiendan cómo la inteligencia artificial decide a quién recomendar, y qué hacer al respecto. Próximo evento: 5 de noviembre."
+    content="Talleres gratuitos en línea para que los médicos en Ecuador entiendan cómo la inteligencia artificial decide a quién recomendar, y qué hacer al respecto. Nuevos talleres planificados para 2027."
   />
   <link rel="canonical" href="https://intellisalud.com/eventos/" />
 
@@ -131,6 +131,23 @@
       display: inline-block; margin-top: 14px; font-weight: 700;
       color: var(--primary); font-size: 0.92rem;
     }
+    /* Past event states */
+    .event-banner-past {
+      pointer-events: none;
+      position: relative;
+    }
+    .event-banner-past img { filter: grayscale(100%); opacity: 0.55; }
+    .event-banner-past .event-banner-footer { opacity: 0.7; }
+    .event-banner-past .btn { background: var(--muted); border-color: var(--muted); }
+    .past-label {
+      position: absolute; top: 12px; left: 12px;
+      background: rgba(0,0,0,0.55); color: #fff;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; padding: 4px 10px; border-radius: 6px;
+    }
+    .caso-tag-past { color: var(--muted); }
+    .caso-card-past { opacity: 0.65; pointer-events: none; }
+
     .caso-soon {
       border-style: dashed;
       background: transparent;
@@ -200,16 +217,17 @@
     <article class="entity-page">
 
       <!-- ═══ BANNER GRANDE — ARRIBA ═══ -->
-      <a class="event-banner" href="https://events.teams.microsoft.com/event/8491fa91-09c1-46f9-9d71-91902f4b49d6@857f552d-f7ba-4bf9-92cb-07a77aa7da85" target="_blank" rel="noopener">
+      <div class="event-banner event-banner-past">
+        <span class="past-label">Evento pasado</span>
         <img src="/assets/taller-ia-banner-v2.jpg" alt="Inteligencia Artificial para Médicos: taller gratuito de IntelliSalud" />
         <div class="event-banner-footer">
           <div class="event-banner-info">
             <strong>Inteligencia Artificial para Médicos — Taller Gratuito</strong>
-            Jueves 5 de noviembre, 7:00–8:00 PM (Ecuador) · En línea · Cupo limitado
+            Jueves 5 de noviembre, 7:00–8:00 PM (Ecuador) · En línea
           </div>
-          <span class="btn btn-primary">Reservar mi lugar gratis</span>
+          <span class="btn btn-primary">Evento finalizado</span>
         </div>
-      </a>
+      </div>
 
       <h2>Por qué hacemos estos talleres</h2>
       <p>
@@ -332,33 +350,34 @@
         </details>
       </div>
 
-      <h2>Próximos eventos</h2>
+      <h2>Eventos</h2>
 
-      <a class="caso-card" href="/taller-ia">
-        <span class="caso-tag">Próximo · 5 de noviembre, 2026</span>
+      <div class="caso-card caso-card-past">
+        <span class="caso-tag caso-tag-past">Pasado · 5 de noviembre, 2026</span>
         <h3>Inteligencia Artificial para Médicos: cómo lograr que ChatGPT y Google lo recomienden</h3>
         <p>
           Taller gratuito en línea, una hora, sin necesidad de conocimientos técnicos. Caso
           real de GASTREND, demostración en vivo y diagnóstico gratuito personalizado.
         </p>
-        <span class="read-more">Ver detalles y reservar →</span>
-      </a>
+        <a class="read-more" href="/taller-ia" style="pointer-events:auto;">Ver detalles del evento →</a>
+      </div>
 
       <div class="caso-card caso-soon">
-        <p>Próximamente se sumarán aquí los siguientes talleres.</p>
+        <p>Nuevos talleres planificados para 2027. Regrese pronto o <a href="https://wa.me/593998286930?text=Hola%2C%20quiero%20enterarme%20de%20los%20pr%C3%B3ximos%20talleres." target="_blank" rel="noopener">escríbanos por WhatsApp</a> para que lo avisemos.</p>
       </div>
 
       <!-- ═══ BANNER GRANDE — ABAJO ═══ -->
-      <a class="event-banner event-banner-bottom" href="https://events.teams.microsoft.com/event/8491fa91-09c1-46f9-9d71-91902f4b49d6@857f552d-f7ba-4bf9-92cb-07a77aa7da85" target="_blank" rel="noopener">
+      <div class="event-banner event-banner-bottom event-banner-past">
+        <span class="past-label">Evento pasado</span>
         <img src="/assets/taller-ia-banner-v2.jpg" alt="Inteligencia Artificial para Médicos: taller gratuito de IntelliSalud" />
         <div class="event-banner-footer">
           <div class="event-banner-info">
             <strong>Inteligencia Artificial para Médicos — Taller Gratuito</strong>
-            Jueves 5 de noviembre, 7:00–8:00 PM (Ecuador) · En línea · Cupo limitado
+            Jueves 5 de noviembre, 7:00–8:00 PM (Ecuador) · En línea
           </div>
-          <span class="btn btn-primary">Reservar mi lugar gratis</span>
+          <span class="btn btn-primary">Evento finalizado</span>
         </div>
-      </a>
+      </div>
 
     </article>
   </main>
